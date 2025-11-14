@@ -1,0 +1,19 @@
+{
+    "cucumberautocomplete.steps": [
+        "features/step_definitions/*.ts"
+    ],
+    "cucumberautocomplete.syncfeatures": "features/*.feature",
+    "cucumberautocomplete.strictGherkinCompletion": true,
+    "cucumberautocomplete.strictGherkinValidation": true,
+    "cucumberautocomplete.smartSnippets": true,
+    "cucumberautocomplete.stepsInvariants": true,
+    "cucumberautocomplete.skipDocStringsFormat": true,
+    "cucumberautocomplete.onTypeFormat": true,
+    "cucumberautocomplete.gherkinDefinitionPart": "(Given|When|Then|Before|After|AfterStep)\\(",
+    "cucumberautocomplete.stepRegExSymbol": "'",
+    "editor.quickSuggestions": {
+        "comments": false,
+        "strings": true,
+        "other": true
+    }
+}
